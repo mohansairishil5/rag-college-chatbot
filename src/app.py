@@ -124,12 +124,85 @@ html, body, [class*="css"] {
     margin-bottom: 10px;
 }
 
+
+/* ==========================================
+   BUTTONS - SUGGESTED QUESTIONS
+========================================== */
+
 div.stButton > button {
     border-radius: 10px;
     font-weight: 700;
     min-height: 43px;
+    background-color: #FFFFFF !important;
+    color: #172B46 !important;
+    border: 1px solid #DCE6F2 !important;
+    opacity: 1 !important;
+    transition: all 0.2s ease;
 }
 
+div.stButton > button p,
+div.stButton > button span {
+    color: #172B46 !important;
+    opacity: 1 !important;
+}
+
+div.stButton > button:hover {
+    background-color: #E8F1FC !important;
+    color: #173F70 !important;
+    border: 1px solid #2878D0 !important;
+    opacity: 1 !important;
+}
+
+div.stButton > button:hover p,
+div.stButton > button:hover span {
+    color: #173F70 !important;
+    opacity: 1 !important;
+}
+
+div.stButton > button:focus,
+div.stButton > button:active {
+    color: #172B46 !important;
+    opacity: 1 !important;
+}
+
+
+/* ==========================================
+   CONVERSATION - TEXT VISIBILITY
+========================================== */
+
+.stApp [data-testid="stMarkdownContainer"] p,
+.stApp [data-testid="stMarkdownContainer"] strong {
+    color: #24364B !important;
+    opacity: 1 !important;
+}
+
+/* Conversation headings and labels */
+
+.stApp [data-testid="stMarkdownContainer"] strong {
+    font-weight: 700;
+}
+
+/* Conversation question text */
+
+.stApp [data-testid="stText"] {
+    color: #24364B !important;
+    opacity: 1 !important;
+}
+
+/* ==========================================
+   FAQ SOURCE DETAILS
+========================================== */
+
+.stApp [data-testid="stExpander"] [data-testid="stMarkdownContainer"] p,
+.stApp [data-testid="stExpander"] [data-testid="stMarkdownContainer"] strong {
+    color: #24364B !important;
+    opacity: 1 !important;
+}
+
+.stApp [data-testid="stExpander"] [data-testid="stCaptionContainer"] {
+    color: #718096 !important;
+    opacity: 1 !important;
+}
 div[data-testid="stTextInput"] input {
     border-radius: 10px;
 }
@@ -207,10 +280,10 @@ with st.sidebar:
     st.markdown("**FAISS**")
 
     st.caption("Language Model")
-    st.markdown("**Qwen 2.5:3B**")
+    st.markdown("**Gemini 3.8 Flash**")
 
     st.caption("Inference Engine")
-    st.markdown("**Ollama**")
+    st.markdown("**Google Gemini API**")
 
     st.divider()
 
@@ -258,7 +331,7 @@ if page == "About the Project":
         ("01", "Question", "Student submits a natural-language question."),
         ("02", "Embedding", "Sentence Transformer converts the question into a vector."),
         ("03", "Retrieval", "FAISS finds semantically similar FAQ records."),
-        ("04", "Generation", "Qwen generates an answer using retrieved context."),
+        ("04", "Generation", "Gemini generates an answer using retrieved college FAQ context."),
         ("05", "Grounding", "The application displays the answer and supporting FAQ sources.")
     ]
 
@@ -281,7 +354,7 @@ if page == "About the Project":
     technologies = [
         (col1, "Python", "Core language"),
         (col2, "FAISS", "Vector retrieval"),
-        (col3, "Ollama", "Local inference"),
+        (col3, "Gemini API", "Cloud inference"),
         (col4, "Streamlit", "User interface")
     ]
 
@@ -310,7 +383,7 @@ else:
     metrics = [
         (col1, "KNOWLEDGE BASE", "60 FAQs"),
         (col2, "KNOWLEDGE DOMAINS", "8 Categories"),
-        (col3, "AI ENGINE", "Qwen 2.5")
+        (col3, "AI ENGINE", "Gemini 3.8 Flash")
     ]
 
     for col, label, value in metrics:
@@ -407,8 +480,8 @@ else:
 
                 st.error(
                     "The AI assistant could not generate a response. "
-                    "Please verify that Ollama is running and "
-                    "Qwen 2.5:3B is installed."
+                    "Please verify the Gemini API configuration "
+                    "and try again."
                 )
 
                 st.caption(f"Technical details: {error}")

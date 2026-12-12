@@ -31,3 +31,5 @@ Thumbs.db
 # Deprecated Hugging Face authentication experiments
 src/check_hf_token.py
 src/verify_hf_auth.py
+# Streamlit secrets
+.streamlit/secrets.toml
