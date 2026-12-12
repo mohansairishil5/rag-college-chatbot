@@ -1,0 +1,53 @@
+question,expected_status,expected_id,top_score,top_faq_id,top_faq_question,correct_rank,expected_retrieval
+What is the admission process?,answerable,FAQ001,0.7849006056785583,FAQ001,What is the admission process?,1.0,Found
+What documents do I need when applying to college?,answerable,FAQ002,0.717068076133728,FAQ002,What documents are required for admission?,1.0,Found
+Can I submit my college application through the internet?,answerable,FAQ003,0.757474422454834,FAQ003,Can I apply for admission online?,1.0,Found
+Is there an eligibility requirement?,answerable,FAQ004,0.728537917137146,FAQ004,Is there an eligibility requirement?,1.0,Found
+I have not received my final results yet. Can I still apply?,answerable,FAQ005,0.5145738124847412,FAQ005,Can students apply before receiving final results?,1.0,Found
+What courses are available?,answerable,FAQ009,0.7498902082443237,FAQ009,What courses are available?,1.0,Found
+How long does an undergraduate degree take?,answerable,FAQ010,0.5573312044143677,FAQ010,What is the duration of an undergraduate course?,1.0,Found
+Does the college offer computer science programs?,answerable,FAQ011,0.713810920715332,FAQ011,Are computer science courses available?,1.0,Found
+Are practical classes conducted?,answerable,FAQ012,0.8041278719902039,FAQ012,Are practical classes conducted?,1.0,Found
+Where can I look at the subjects and topics in my course?,answerable,FAQ016,0.5668758153915405,FAQ016,Where can I find the course syllabus?,1.0,Found
+How can I pay my tuition fees?,answerable,FAQ017,0.7155386805534363,FAQ017,How can I pay my tuition fees?,1.0,Found
+Is it possible to pay my college fees online?,answerable,FAQ018,0.8386308550834656,FAQ018,Can I pay fees online?,1.0,Found
+Can I split my tuition payment into smaller payments?,answerable,FAQ020,0.5790897607803345,FAQ020,Can I pay fees in installments?,1.0,Found
+Where can I get a fee receipt?,answerable,FAQ021,0.7200969457626343,FAQ021,Where can I get a fee receipt?,1.0,Found
+My fee transaction failed. What should I do?,answerable,FAQ022,0.651405930519104,FAQ022,What should I do if my fee payment fails?,1.0,Found
+Does the college have a placement cell?,answerable,FAQ053,0.8543534278869629,FAQ053,Does the college have a placement cell?,1.0,Found
+How do I sign up for campus placements?,answerable,FAQ054,0.6602826118469238,FAQ054,How can I register for placements?,1.0,Found
+Will the college provide technical training for placements?,answerable,FAQ055,0.634772539138794,FAQ055,Are technical training sessions provided?,1.0,Found
+Are mock interviews conducted?,answerable,FAQ056,0.7580976486206055,FAQ056,Are mock interviews conducted?,1.0,Found
+How can I find out when companies are visiting for recruitment?,answerable,FAQ059,0.3943372368812561,FAQ040,How can I check my attendance?,,Not found
+Does the college provide scholarships?,answerable,FAQ025,0.7817511558532715,FAQ025,Does the college provide scholarships?,1.0,Found
+What conditions must I meet to receive a scholarship?,answerable,FAQ026,0.6352856159210205,FAQ027,How can I apply for a scholarship?,2.0,Found
+What is the procedure for applying for financial scholarships?,answerable,FAQ027,0.7500137686729431,FAQ027,How can I apply for a scholarship?,1.0,Found
+Are merit-based scholarships available?,answerable,FAQ028,0.8990217447280884,FAQ028,Are merit-based scholarships available?,1.0,Found
+I want to know whether my scholarship application has been approved.,answerable,FAQ031,0.7458741068840027,FAQ031,How can I check my scholarship status?,1.0,Found
+How can I find the examination timetable?,answerable,FAQ032,0.8400323390960693,FAQ032,How can I find the examination timetable?,1.0,Found
+Where can I check my exam marks?,answerable,FAQ033,0.6544368863105774,FAQ033,Where can I get my examination results?,1.0,Found
+What happens if I am unable to attend an examination?,answerable,FAQ034,0.662126898765564,FAQ034,What happens if I miss an examination?,1.0,Found
+Are internal assessments conducted?,answerable,FAQ035,0.822280764579773,FAQ035,Are internal assessments conducted?,1.0,Found
+I am unhappy with my marks. Can I request another evaluation?,answerable,FAQ036,0.4209006130695343,FAQ037,Can I obtain a duplicate marksheet?,4.0,Found
+Is attendance mandatory?,answerable,FAQ039,0.7841155529022217,FAQ039,Is attendance mandatory?,1.0,Found
+Where can I see my attendance percentage?,answerable,FAQ040,0.6673146486282349,FAQ040,How can I check my attendance?,1.0,Found
+Can I inform the college if I am absent?,answerable,FAQ041,0.6014399528503418,FAQ041,How do I report an absence?,1.0,Found
+Does attendance affect examination eligibility?,answerable,FAQ044,0.8755223751068115,FAQ044,Does attendance affect examination eligibility?,1.0,Found
+My attendance percentage is incorrect. How can I get it fixed?,answerable,FAQ045,0.5332232117652893,FAQ045,Can attendance records be corrected?,1.0,Found
+Does the college provide hostel facilities?,answerable,FAQ046,0.7706171274185181,FAQ046,Does the college provide hostel facilities?,1.0,Found
+What is the process for getting a room in the college hostel?,answerable,FAQ047,0.6080853939056396,FAQ046,Does the college provide hostel facilities?,3.0,Found
+Are there different hostel facilities for students?,answerable,FAQ048,0.7649992108345032,FAQ048,Are separate hostel facilities available?,1.0,Found
+Are meals provided in the hostel?,answerable,FAQ049,0.8680242896080017,FAQ049,Are meals provided in the hostel?,1.0,Found
+I am facing a problem in my hostel. Who can help me?,answerable,FAQ050,0.6692619919776917,FAQ050,Whom should I contact for hostel complaints?,1.0,Found
+What is the weather in Hyderabad today?,unanswerable,,0.09487012028694153,FAQ051,Are visitors allowed in the hostel?,,No expected FAQ
+Who won the FIFA World Cup?,unanswerable,,0.09290880709886551,FAQ033,Where can I get my examination results?,,No expected FAQ
+Explain how photosynthesis works.,unanswerable,,0.20540641248226166,FAQ017,How can I pay my tuition fees?,,No expected FAQ
+What is the exact hostel fee for international students?,unanswerable,,0.527492880821228,FAQ046,Does the college provide hostel facilities?,,No expected FAQ
+Can you recommend a laptop for machine learning?,unanswerable,,0.3246011734008789,FAQ011,Are computer science courses available?,,No expected FAQ
+What is the current stock price of Apple?,unanswerable,,0.09720979630947113,FAQ059,How can I know about placement drives?,,No expected FAQ
+Who is the Prime Minister of India?,unanswerable,,0.10364051163196564,FAQ050,Whom should I contact for hostel complaints?,,No expected FAQ
+Can I get a refund for my college fees?,answerable,FAQ024,0.7885164022445679,FAQ024,Can I request a fee refund?,1.0,Found
+Does the college have a swimming pool?,unanswerable,,0.4003474712371826,FAQ053,Does the college have a placement cell?,,No expected FAQ
+What is the salary package offered by Google?,unanswerable,,0.21980464458465576,FAQ026,Who is eligible for scholarships?,,No expected FAQ
+What are the college admission requirements?,answerable,FAQ004,0.6677590608596802,FAQ004,Is there an eligibility requirement?,1.0,Found
+How do I apply for hostel accommodation?,answerable,FAQ047,0.8424679636955261,FAQ047,How can I apply for hostel accommodation?,1.0,Found

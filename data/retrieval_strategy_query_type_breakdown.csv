@@ -1,0 +1,10 @@
+strategy,query_type,Hit_at_1,Hit_at_5,MRR_at_5
+Original_Category_Question_Answer,exact,100.0,100.0,100.0
+Original_Category_Question_Answer,indirect,75.0,87.5,78.12
+Original_Category_Question_Answer,paraphrased,87.5,100.0,92.71
+Query_Expanded,exact,100.0,100.0,100.0
+Query_Expanded,indirect,87.5,100.0,91.67
+Query_Expanded,paraphrased,81.25,100.0,89.58
+Question_Only,exact,100.0,100.0,100.0
+Question_Only,indirect,75.0,87.5,79.17
+Question_Only,paraphrased,81.25,100.0,89.58

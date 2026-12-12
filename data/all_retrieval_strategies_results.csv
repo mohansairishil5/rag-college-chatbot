@@ -1,0 +1,121 @@
+strategy,question,expected_id,category,query_type,retrieved_ids,correct_rank,hit_at_1,hit_at_3,hit_at_5,reciprocal_rank_at_5
+Original_Category_Question_Answer,What is the admission process?,FAQ001,Admissions,exact,"FAQ001, FAQ007, FAQ003, FAQ006, FAQ004",1.0,1,1,1,1.0
+Question_Only,What is the admission process?,FAQ001,Admissions,exact,"FAQ001, FAQ007, FAQ002, FAQ003, FAQ006",1.0,1,1,1,1.0
+Query_Expanded,What is the admission process?,FAQ001,Admissions,exact,"FAQ001, FAQ007, FAQ054, FAQ002, FAQ003",1.0,1,1,1,1.0
+Original_Category_Question_Answer,What documents do I need when applying to college?,FAQ002,Admissions,paraphrased,"FAQ002, FAQ029, FAQ027, FAQ004, FAQ007",1.0,1,1,1,1.0
+Question_Only,What documents do I need when applying to college?,FAQ002,Admissions,paraphrased,"FAQ002, FAQ029, FAQ027, FAQ007, FAQ004",1.0,1,1,1,1.0
+Query_Expanded,What documents do I need when applying to college?,FAQ002,Admissions,paraphrased,"FAQ002, FAQ029, FAQ027, FAQ007, FAQ057",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Can I submit my college application through the internet?,FAQ003,Admissions,paraphrased,"FAQ003, FAQ018, FAQ005, FAQ001, FAQ006",1.0,1,1,1,1.0
+Question_Only,Can I submit my college application through the internet?,FAQ003,Admissions,paraphrased,"FAQ003, FAQ027, FAQ005, FAQ025, FAQ001",1.0,1,1,1,1.0
+Query_Expanded,Can I submit my college application through the internet?,FAQ003,Admissions,paraphrased,"FAQ003, FAQ053, FAQ054, FAQ057, FAQ027",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Is there an eligibility requirement?,FAQ004,Admissions,exact,"FAQ004, FAQ057, FAQ007, FAQ044, FAQ054",1.0,1,1,1,1.0
+Question_Only,Is there an eligibility requirement?,FAQ004,Admissions,exact,"FAQ004, FAQ007, FAQ026, FAQ044, FAQ002",1.0,1,1,1,1.0
+Query_Expanded,Is there an eligibility requirement?,FAQ004,Admissions,exact,"FAQ004, FAQ007, FAQ057, FAQ026, FAQ044",1.0,1,1,1,1.0
+Original_Category_Question_Answer,I have not received my final results yet. Can I still apply?,FAQ005,Admissions,indirect,"FAQ005, FAQ033, FAQ036, FAQ034, FAQ037",1.0,1,1,1,1.0
+Question_Only,I have not received my final results yet. Can I still apply?,FAQ005,Admissions,indirect,"FAQ005, FAQ033, FAQ036, FAQ037, FAQ034",1.0,1,1,1,1.0
+Query_Expanded,I have not received my final results yet. Can I still apply?,FAQ005,Admissions,indirect,"FAQ005, FAQ033, FAQ036, FAQ037, FAQ034",1.0,1,1,1,1.0
+Original_Category_Question_Answer,What courses are available?,FAQ009,Courses,exact,"FAQ009, FAQ011, FAQ013, FAQ016, FAQ014",1.0,1,1,1,1.0
+Question_Only,What courses are available?,FAQ009,Courses,exact,"FAQ009, FAQ011, FAQ016, FAQ012, FAQ010",1.0,1,1,1,1.0
+Query_Expanded,What courses are available?,FAQ009,Courses,exact,"FAQ009, FAQ011, FAQ016, FAQ012, FAQ010",1.0,1,1,1,1.0
+Original_Category_Question_Answer,How long does an undergraduate degree take?,FAQ010,Courses,paraphrased,"FAQ010, FAQ009, FAQ015, FAQ004, FAQ001",1.0,1,1,1,1.0
+Question_Only,How long does an undergraduate degree take?,FAQ010,Courses,paraphrased,"FAQ010, FAQ001, FAQ015, FAQ025, FAQ060",1.0,1,1,1,1.0
+Query_Expanded,How long does an undergraduate degree take?,FAQ010,Courses,paraphrased,"FAQ010, FAQ001, FAQ015, FAQ060, FAQ057",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Does the college offer computer science programs?,FAQ011,Courses,paraphrased,"FAQ011, FAQ009, FAQ053, FAQ014, FAQ025",1.0,1,1,1,1.0
+Question_Only,Does the college offer computer science programs?,FAQ011,Courses,paraphrased,"FAQ011, FAQ025, FAQ060, FAQ053, FAQ046",1.0,1,1,1,1.0
+Query_Expanded,Does the college offer computer science programs?,FAQ011,Courses,paraphrased,"FAQ011, FAQ055, FAQ053, FAQ025, FAQ060",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Are practical classes conducted?,FAQ012,Courses,exact,"FAQ012, FAQ038, FAQ035, FAQ039, FAQ014",1.0,1,1,1,1.0
+Question_Only,Are practical classes conducted?,FAQ012,Courses,exact,"FAQ012, FAQ038, FAQ035, FAQ014, FAQ009",1.0,1,1,1,1.0
+Query_Expanded,Are practical classes conducted?,FAQ012,Courses,exact,"FAQ012, FAQ038, FAQ055, FAQ035, FAQ014",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Where can I look at the subjects and topics in my course?,FAQ016,Courses,indirect,"FAQ016, FAQ013, FAQ011, FAQ009, FAQ033",1.0,1,1,1,1.0
+Question_Only,Where can I look at the subjects and topics in my course?,FAQ016,Courses,indirect,"FAQ016, FAQ009, FAQ013, FAQ011, FAQ012",1.0,1,1,1,1.0
+Query_Expanded,Where can I look at the subjects and topics in my course?,FAQ016,Courses,indirect,"FAQ016, FAQ009, FAQ013, FAQ011, FAQ012",1.0,1,1,1,1.0
+Original_Category_Question_Answer,How can I pay my tuition fees?,FAQ017,Fees,exact,"FAQ017, FAQ018, FAQ020, FAQ022, FAQ019",1.0,1,1,1,1.0
+Question_Only,How can I pay my tuition fees?,FAQ017,Fees,exact,"FAQ017, FAQ027, FAQ019, FAQ020, FAQ031",1.0,1,1,1,1.0
+Query_Expanded,How can I pay my tuition fees?,FAQ017,Fees,exact,"FAQ017, FAQ027, FAQ019, FAQ020, FAQ031",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Is it possible to pay my college fees online?,FAQ018,Fees,paraphrased,"FAQ018, FAQ020, FAQ017, FAQ024, FAQ021",1.0,1,1,1,1.0
+Question_Only,Is it possible to pay my college fees online?,FAQ018,Fees,paraphrased,"FAQ018, FAQ017, FAQ019, FAQ020, FAQ025",1.0,1,1,1,1.0
+Query_Expanded,Is it possible to pay my college fees online?,FAQ018,Fees,paraphrased,"FAQ018, FAQ017, FAQ019, FAQ020, FAQ025",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Can I split my tuition payment into smaller payments?,FAQ020,Fees,paraphrased,"FAQ020, FAQ017, FAQ030, FAQ018, FAQ019",1.0,1,1,1,1.0
+Question_Only,Can I split my tuition payment into smaller payments?,FAQ020,Fees,paraphrased,"FAQ017, FAQ030, FAQ020, FAQ019, FAQ025",3.0,0,1,1,0.3333333333333333
+Query_Expanded,Can I split my tuition payment into smaller payments?,FAQ020,Fees,paraphrased,"FAQ017, FAQ030, FAQ020, FAQ019, FAQ025",3.0,0,1,1,0.3333333333333333
+Original_Category_Question_Answer,Where can I get a fee receipt?,FAQ021,Fees,exact,"FAQ021, FAQ022, FAQ024, FAQ018, FAQ023",1.0,1,1,1,1.0
+Question_Only,Where can I get a fee receipt?,FAQ021,Fees,exact,"FAQ021, FAQ024, FAQ022, FAQ018, FAQ023",1.0,1,1,1,1.0
+Query_Expanded,Where can I get a fee receipt?,FAQ021,Fees,exact,"FAQ021, FAQ024, FAQ022, FAQ018, FAQ023",1.0,1,1,1,1.0
+Original_Category_Question_Answer,My fee transaction failed. What should I do?,FAQ022,Fees,indirect,"FAQ022, FAQ024, FAQ021, FAQ018, FAQ043",1.0,1,1,1,1.0
+Question_Only,My fee transaction failed. What should I do?,FAQ022,Fees,indirect,"FAQ022, FAQ024, FAQ021, FAQ018, FAQ020",1.0,1,1,1,1.0
+Query_Expanded,My fee transaction failed. What should I do?,FAQ022,Fees,indirect,"FAQ022, FAQ024, FAQ021, FAQ018, FAQ020",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Does the college have a placement cell?,FAQ053,Placements,exact,"FAQ053, FAQ058, FAQ059, FAQ054, FAQ060",1.0,1,1,1,1.0
+Question_Only,Does the college have a placement cell?,FAQ053,Placements,exact,"FAQ053, FAQ058, FAQ060, FAQ057, FAQ025",1.0,1,1,1,1.0
+Query_Expanded,Does the college have a placement cell?,FAQ053,Placements,exact,"FAQ053, FAQ058, FAQ060, FAQ054, FAQ056",1.0,1,1,1,1.0
+Original_Category_Question_Answer,How do I sign up for campus placements?,FAQ054,Placements,paraphrased,"FAQ054, FAQ059, FAQ001, FAQ003, FAQ047",1.0,1,1,1,1.0
+Question_Only,How do I sign up for campus placements?,FAQ054,Placements,paraphrased,"FAQ054, FAQ053, FAQ047, FAQ027, FAQ003",1.0,1,1,1,1.0
+Query_Expanded,How do I sign up for campus placements?,FAQ054,Placements,paraphrased,"FAQ054, FAQ053, FAQ059, FAQ057, FAQ060",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Will the college provide technical training for placements?,FAQ055,Placements,paraphrased,"FAQ055, FAQ053, FAQ060, FAQ059, FAQ009",1.0,1,1,1,1.0
+Question_Only,Will the college provide technical training for placements?,FAQ055,Placements,paraphrased,"FAQ055, FAQ060, FAQ053, FAQ057, FAQ011",1.0,1,1,1,1.0
+Query_Expanded,Will the college provide technical training for placements?,FAQ055,Placements,paraphrased,"FAQ055, FAQ053, FAQ060, FAQ056, FAQ057",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Are mock interviews conducted?,FAQ056,Placements,exact,"FAQ056, FAQ038, FAQ012, FAQ035, FAQ055",1.0,1,1,1,1.0
+Question_Only,Are mock interviews conducted?,FAQ056,Placements,exact,"FAQ056, FAQ038, FAQ035, FAQ055, FAQ012",1.0,1,1,1,1.0
+Query_Expanded,Are mock interviews conducted?,FAQ056,Placements,exact,"FAQ056, FAQ038, FAQ035, FAQ055, FAQ060",1.0,1,1,1,1.0
+Original_Category_Question_Answer,How can I find out when companies are visiting for recruitment?,FAQ059,Placements,indirect,"FAQ040, FAQ056, FAQ006, FAQ031, FAQ032",,0,0,0,0.0
+Question_Only,How can I find out when companies are visiting for recruitment?,FAQ059,Placements,indirect,"FAQ040, FAQ006, FAQ041, FAQ031, FAQ043",,0,0,0,0.0
+Query_Expanded,How can I find out when companies are visiting for recruitment?,FAQ059,Placements,indirect,"FAQ059, FAQ040, FAQ054, FAQ055, FAQ060",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Does the college provide scholarships?,FAQ025,Scholarships,exact,"FAQ025, FAQ028, FAQ026, FAQ053, FAQ029",1.0,1,1,1,1.0
+Question_Only,Does the college provide scholarships?,FAQ025,Scholarships,exact,"FAQ025, FAQ026, FAQ028, FAQ046, FAQ060",1.0,1,1,1,1.0
+Query_Expanded,Does the college provide scholarships?,FAQ025,Scholarships,exact,"FAQ025, FAQ026, FAQ028, FAQ053, FAQ046",1.0,1,1,1,1.0
+Original_Category_Question_Answer,What conditions must I meet to receive a scholarship?,FAQ026,Scholarships,paraphrased,"FAQ027, FAQ026, FAQ029, FAQ025, FAQ004",2.0,0,1,1,0.5
+Question_Only,What conditions must I meet to receive a scholarship?,FAQ026,Scholarships,paraphrased,"FAQ027, FAQ026, FAQ029, FAQ025, FAQ031",2.0,0,1,1,0.5
+Query_Expanded,What conditions must I meet to receive a scholarship?,FAQ026,Scholarships,paraphrased,"FAQ027, FAQ026, FAQ029, FAQ025, FAQ031",2.0,0,1,1,0.5
+Original_Category_Question_Answer,What is the procedure for applying for financial scholarships?,FAQ027,Scholarships,paraphrased,"FAQ027, FAQ031, FAQ026, FAQ029, FAQ030",1.0,1,1,1,1.0
+Question_Only,What is the procedure for applying for financial scholarships?,FAQ027,Scholarships,paraphrased,"FAQ027, FAQ029, FAQ026, FAQ031, FAQ030",1.0,1,1,1,1.0
+Query_Expanded,What is the procedure for applying for financial scholarships?,FAQ027,Scholarships,paraphrased,"FAQ027, FAQ029, FAQ026, FAQ031, FAQ030",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Are merit-based scholarships available?,FAQ028,Scholarships,exact,"FAQ028, FAQ025, FAQ026, FAQ031, FAQ030",1.0,1,1,1,1.0
+Question_Only,Are merit-based scholarships available?,FAQ028,Scholarships,exact,"FAQ028, FAQ026, FAQ025, FAQ027, FAQ029",1.0,1,1,1,1.0
+Query_Expanded,Are merit-based scholarships available?,FAQ028,Scholarships,exact,"FAQ028, FAQ026, FAQ025, FAQ027, FAQ029",1.0,1,1,1,1.0
+Original_Category_Question_Answer,I want to know whether my scholarship application has been approved.,FAQ031,Scholarships,indirect,"FAQ031, FAQ027, FAQ006, FAQ030, FAQ025",1.0,1,1,1,1.0
+Question_Only,I want to know whether my scholarship application has been approved.,FAQ031,Scholarships,indirect,"FAQ031, FAQ027, FAQ025, FAQ006, FAQ026",1.0,1,1,1,1.0
+Query_Expanded,I want to know whether my scholarship application has been approved.,FAQ031,Scholarships,indirect,"FAQ031, FAQ027, FAQ025, FAQ006, FAQ026",1.0,1,1,1,1.0
+Original_Category_Question_Answer,How can I find the examination timetable?,FAQ032,Examinations,exact,"FAQ032, FAQ033, FAQ016, FAQ034, FAQ040",1.0,1,1,1,1.0
+Question_Only,How can I find the examination timetable?,FAQ032,Examinations,exact,"FAQ032, FAQ033, FAQ016, FAQ034, FAQ040",1.0,1,1,1,1.0
+Query_Expanded,How can I find the examination timetable?,FAQ032,Examinations,exact,"FAQ032, FAQ033, FAQ016, FAQ034, FAQ040",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Where can I check my exam marks?,FAQ033,Examinations,paraphrased,"FAQ033, FAQ032, FAQ037, FAQ034, FAQ006",1.0,1,1,1,1.0
+Question_Only,Where can I check my exam marks?,FAQ033,Examinations,paraphrased,"FAQ033, FAQ032, FAQ037, FAQ038, FAQ034",1.0,1,1,1,1.0
+Query_Expanded,Where can I check my exam marks?,FAQ033,Examinations,paraphrased,"FAQ033, FAQ032, FAQ037, FAQ038, FAQ034",1.0,1,1,1,1.0
+Original_Category_Question_Answer,What happens if I am unable to attend an examination?,FAQ034,Examinations,paraphrased,"FAQ034, FAQ044, FAQ033, FAQ036, FAQ039",1.0,1,1,1,1.0
+Question_Only,What happens if I am unable to attend an examination?,FAQ034,Examinations,paraphrased,"FAQ034, FAQ044, FAQ033, FAQ036, FAQ032",1.0,1,1,1,1.0
+Query_Expanded,What happens if I am unable to attend an examination?,FAQ034,Examinations,paraphrased,"FAQ034, FAQ044, FAQ033, FAQ036, FAQ032",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Are internal assessments conducted?,FAQ035,Examinations,exact,"FAQ035, FAQ038, FAQ012, FAQ033, FAQ034",1.0,1,1,1,1.0
+Question_Only,Are internal assessments conducted?,FAQ035,Examinations,exact,"FAQ035, FAQ038, FAQ033, FAQ012, FAQ023",1.0,1,1,1,1.0
+Query_Expanded,Are internal assessments conducted?,FAQ035,Examinations,exact,"FAQ035, FAQ038, FAQ033, FAQ012, FAQ023",1.0,1,1,1,1.0
+Original_Category_Question_Answer,I am unhappy with my marks. Can I request another evaluation?,FAQ036,Examinations,indirect,"FAQ037, FAQ033, FAQ034, FAQ036, FAQ032",4.0,0,0,1,0.25
+Question_Only,I am unhappy with my marks. Can I request another evaluation?,FAQ036,Examinations,indirect,"FAQ033, FAQ037, FAQ036, FAQ034, FAQ035",3.0,0,1,1,0.3333333333333333
+Query_Expanded,I am unhappy with my marks. Can I request another evaluation?,FAQ036,Examinations,indirect,"FAQ033, FAQ037, FAQ036, FAQ034, FAQ035",3.0,0,1,1,0.3333333333333333
+Original_Category_Question_Answer,Is attendance mandatory?,FAQ039,Attendance,exact,"FAQ039, FAQ042, FAQ044, FAQ040, FAQ041",1.0,1,1,1,1.0
+Question_Only,Is attendance mandatory?,FAQ039,Attendance,exact,"FAQ039, FAQ044, FAQ042, FAQ040, FAQ045",1.0,1,1,1,1.0
+Query_Expanded,Is attendance mandatory?,FAQ039,Attendance,exact,"FAQ039, FAQ044, FAQ042, FAQ040, FAQ045",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Where can I see my attendance percentage?,FAQ040,Attendance,paraphrased,"FAQ040, FAQ006, FAQ031, FAQ041, FAQ039",1.0,1,1,1,1.0
+Question_Only,Where can I see my attendance percentage?,FAQ040,Attendance,paraphrased,"FAQ040, FAQ039, FAQ041, FAQ043, FAQ045",1.0,1,1,1,1.0
+Query_Expanded,Where can I see my attendance percentage?,FAQ040,Attendance,paraphrased,"FAQ040, FAQ039, FAQ041, FAQ043, FAQ045",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Can I inform the college if I am absent?,FAQ041,Attendance,paraphrased,"FAQ041, FAQ042, FAQ040, FAQ039, FAQ034",1.0,1,1,1,1.0
+Question_Only,Can I inform the college if I am absent?,FAQ041,Attendance,paraphrased,"FAQ041, FAQ040, FAQ039, FAQ043, FAQ042",1.0,1,1,1,1.0
+Query_Expanded,Can I inform the college if I am absent?,FAQ041,Attendance,paraphrased,"FAQ041, FAQ040, FAQ039, FAQ043, FAQ042",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Does attendance affect examination eligibility?,FAQ044,Attendance,exact,"FAQ044, FAQ039, FAQ034, FAQ057, FAQ004",1.0,1,1,1,1.0
+Question_Only,Does attendance affect examination eligibility?,FAQ044,Attendance,exact,"FAQ044, FAQ039, FAQ034, FAQ007, FAQ042",1.0,1,1,1,1.0
+Query_Expanded,Does attendance affect examination eligibility?,FAQ044,Attendance,exact,"FAQ044, FAQ039, FAQ034, FAQ007, FAQ057",1.0,1,1,1,1.0
+Original_Category_Question_Answer,My attendance percentage is incorrect. How can I get it fixed?,FAQ045,Attendance,indirect,"FAQ045, FAQ043, FAQ040, FAQ041, FAQ022",1.0,1,1,1,1.0
+Question_Only,My attendance percentage is incorrect. How can I get it fixed?,FAQ045,Attendance,indirect,"FAQ045, FAQ043, FAQ040, FAQ041, FAQ039",1.0,1,1,1,1.0
+Query_Expanded,My attendance percentage is incorrect. How can I get it fixed?,FAQ045,Attendance,indirect,"FAQ045, FAQ043, FAQ040, FAQ041, FAQ039",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Does the college provide hostel facilities?,FAQ046,Hostel,exact,"FAQ046, FAQ048, FAQ049, FAQ053, FAQ047",1.0,1,1,1,1.0
+Question_Only,Does the college provide hostel facilities?,FAQ046,Hostel,exact,"FAQ046, FAQ048, FAQ049, FAQ051, FAQ025",1.0,1,1,1,1.0
+Query_Expanded,Does the college provide hostel facilities?,FAQ046,Hostel,exact,"FAQ046, FAQ048, FAQ049, FAQ053, FAQ051",1.0,1,1,1,1.0
+Original_Category_Question_Answer,What is the process for getting a room in the college hostel?,FAQ047,Hostel,paraphrased,"FAQ046, FAQ048, FAQ047, FAQ051, FAQ049",3.0,0,1,1,0.3333333333333333
+Question_Only,What is the process for getting a room in the college hostel?,FAQ047,Hostel,paraphrased,"FAQ046, FAQ047, FAQ048, FAQ051, FAQ049",2.0,0,1,1,0.5
+Query_Expanded,What is the process for getting a room in the college hostel?,FAQ047,Hostel,paraphrased,"FAQ046, FAQ047, FAQ054, FAQ048, FAQ051",2.0,0,1,1,0.5
+Original_Category_Question_Answer,Are there different hostel facilities for students?,FAQ048,Hostel,paraphrased,"FAQ048, FAQ046, FAQ051, FAQ047, FAQ049",1.0,1,1,1,1.0
+Question_Only,Are there different hostel facilities for students?,FAQ048,Hostel,paraphrased,"FAQ048, FAQ046, FAQ051, FAQ049, FAQ047",1.0,1,1,1,1.0
+Query_Expanded,Are there different hostel facilities for students?,FAQ048,Hostel,paraphrased,"FAQ048, FAQ046, FAQ051, FAQ049, FAQ047",1.0,1,1,1,1.0
+Original_Category_Question_Answer,Are meals provided in the hostel?,FAQ049,Hostel,exact,"FAQ049, FAQ048, FAQ046, FAQ051, FAQ052",1.0,1,1,1,1.0
+Question_Only,Are meals provided in the hostel?,FAQ049,Hostel,exact,"FAQ049, FAQ046, FAQ048, FAQ051, FAQ052",1.0,1,1,1,1.0
+Query_Expanded,Are meals provided in the hostel?,FAQ049,Hostel,exact,"FAQ049, FAQ046, FAQ048, FAQ051, FAQ052",1.0,1,1,1,1.0
+Original_Category_Question_Answer,I am facing a problem in my hostel. Who can help me?,FAQ050,Hostel,indirect,"FAQ050, FAQ047, FAQ051, FAQ052, FAQ046",1.0,1,1,1,1.0
+Question_Only,I am facing a problem in my hostel. Who can help me?,FAQ050,Hostel,indirect,"FAQ050, FAQ047, FAQ051, FAQ048, FAQ052",1.0,1,1,1,1.0
+Query_Expanded,I am facing a problem in my hostel. Who can help me?,FAQ050,Hostel,indirect,"FAQ050, FAQ047, FAQ051, FAQ048, FAQ052",1.0,1,1,1,1.0

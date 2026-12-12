@@ -1,0 +1,14 @@
+
+question,expected_status,expected_id
+"What is the weather in Hyderabad today?",unanswerable,
+"Who won the FIFA World Cup?",unanswerable,
+"Explain how photosynthesis works.",unanswerable,
+"What is the exact hostel fee for international students?",unanswerable,
+"Can you recommend a laptop for machine learning?",unanswerable,
+"What is the current stock price of Apple?",unanswerable,
+"Who is the Prime Minister of India?",unanswerable,
+"Can I get a refund for my college fees?",answerable,FAQ024
+"Does the college have a swimming pool?",unanswerable,
+"What is the salary package offered by Google?",unanswerable,
+"What are the college admission requirements?",answerable,FAQ004
+"How do I apply for hostel accommodation?",answerable,FAQ047

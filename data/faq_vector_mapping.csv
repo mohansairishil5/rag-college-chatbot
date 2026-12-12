@@ -1,0 +1,169 @@
+vector_id,faq_id,category,text_type,searchable_text
+0,FAQ001,Admissions,original,"Category: Admissions
+Question: What is the admission process?"
+1,FAQ002,Admissions,original,"Category: Admissions
+Question: What documents are required for admission?"
+2,FAQ003,Admissions,original,"Category: Admissions
+Question: Can I apply for admission online?"
+3,FAQ004,Admissions,original,"Category: Admissions
+Question: Is there an eligibility requirement?"
+4,FAQ005,Admissions,original,"Category: Admissions
+Question: Can students apply before receiving final results?"
+5,FAQ006,Admissions,original,"Category: Admissions
+Question: How can I check my admission status?"
+6,FAQ007,Admissions,original,"Category: Admissions
+Question: Is an entrance examination required?"
+7,FAQ008,Admissions,original,"Category: Admissions
+Question: Can I change my selected course?"
+8,FAQ009,Courses,original,"Category: Courses
+Question: What courses are available?"
+9,FAQ010,Courses,original,"Category: Courses
+Question: What is the duration of an undergraduate course?"
+10,FAQ011,Courses,original,"Category: Courses
+Question: Are computer science courses available?"
+11,FAQ012,Courses,original,"Category: Courses
+Question: Are practical classes conducted?"
+12,FAQ013,Courses,original,"Category: Courses
+Question: Can students choose elective subjects?"
+13,FAQ014,Courses,original,"Category: Courses
+Question: Is project work included in courses?"
+14,FAQ015,Courses,original,"Category: Courses
+Question: Are internships part of the curriculum?"
+15,FAQ016,Courses,original,"Category: Courses
+Question: Where can I find the course syllabus?"
+16,FAQ017,Fees,original,"Category: Fees
+Question: How can I pay my tuition fees?"
+17,FAQ018,Fees,original,"Category: Fees
+Question: Can I pay fees online?"
+18,FAQ019,Fees,original,"Category: Fees
+Question: Are tuition fees the same for every course?"
+19,FAQ020,Fees,original,"Category: Fees
+Question: Can I pay fees in installments?"
+20,FAQ021,Fees,original,"Category: Fees
+Question: Where can I get a fee receipt?"
+21,FAQ022,Fees,original,"Category: Fees
+Question: What should I do if my fee payment fails?"
+22,FAQ023,Fees,original,"Category: Fees
+Question: Are examination fees separate?"
+23,FAQ024,Fees,original,"Category: Fees
+Question: Can I request a fee refund?"
+24,FAQ025,Scholarships,original,"Category: Scholarships
+Question: Does the college provide scholarships?"
+25,FAQ026,Scholarships,original,"Category: Scholarships
+Question: Who is eligible for scholarships?"
+26,FAQ027,Scholarships,original,"Category: Scholarships
+Question: How can I apply for a scholarship?"
+27,FAQ028,Scholarships,original,"Category: Scholarships
+Question: Are merit-based scholarships available?"
+28,FAQ029,Scholarships,original,"Category: Scholarships
+Question: Which documents are needed for scholarships?"
+29,FAQ030,Scholarships,original,"Category: Scholarships
+Question: Can I apply for multiple scholarships?"
+30,FAQ031,Scholarships,original,"Category: Scholarships
+Question: How can I check my scholarship status?"
+31,FAQ032,Examinations,original,"Category: Examinations
+Question: How can I find the examination timetable?"
+32,FAQ033,Examinations,original,"Category: Examinations
+Question: Where can I get my examination results?"
+33,FAQ034,Examinations,original,"Category: Examinations
+Question: What happens if I miss an examination?"
+34,FAQ035,Examinations,original,"Category: Examinations
+Question: Are internal assessments conducted?"
+35,FAQ036,Examinations,original,"Category: Examinations
+Question: How can I apply for revaluation?"
+36,FAQ037,Examinations,original,"Category: Examinations
+Question: Can I obtain a duplicate marksheet?"
+37,FAQ038,Examinations,original,"Category: Examinations
+Question: Are practical examinations conducted?"
+38,FAQ039,Attendance,original,"Category: Attendance
+Question: Is attendance mandatory?"
+39,FAQ040,Attendance,original,"Category: Attendance
+Question: How can I check my attendance?"
+40,FAQ041,Attendance,original,"Category: Attendance
+Question: How do I report an absence?"
+41,FAQ042,Attendance,original,"Category: Attendance
+Question: Can medical leave be considered?"
+42,FAQ043,Attendance,original,"Category: Attendance
+Question: Who should I contact about attendance errors?"
+43,FAQ044,Attendance,original,"Category: Attendance
+Question: Does attendance affect examination eligibility?"
+44,FAQ045,Attendance,original,"Category: Attendance
+Question: Can attendance records be corrected?"
+45,FAQ046,Hostel,original,"Category: Hostel
+Question: Does the college provide hostel facilities?"
+46,FAQ047,Hostel,original,"Category: Hostel
+Question: How can I apply for hostel accommodation?"
+47,FAQ048,Hostel,original,"Category: Hostel
+Question: Are separate hostel facilities available?"
+48,FAQ049,Hostel,original,"Category: Hostel
+Question: Are meals provided in the hostel?"
+49,FAQ050,Hostel,original,"Category: Hostel
+Question: Whom should I contact for hostel complaints?"
+50,FAQ051,Hostel,original,"Category: Hostel
+Question: Are visitors allowed in the hostel?"
+51,FAQ052,Hostel,original,"Category: Hostel
+Question: Can I leave the hostel during weekends?"
+52,FAQ053,Placements,original,"Category: Placements
+Question: Does the college have a placement cell?"
+53,FAQ054,Placements,original,"Category: Placements
+Question: How can I register for placements?"
+54,FAQ055,Placements,original,"Category: Placements
+Question: Are technical training sessions provided?"
+55,FAQ056,Placements,original,"Category: Placements
+Question: Are mock interviews conducted?"
+56,FAQ057,Placements,original,"Category: Placements
+Question: Can final-year students participate in placements?"
+57,FAQ058,Placements,original,"Category: Placements
+Question: Are internships supported by the placement cell?"
+58,FAQ059,Placements,original,"Category: Placements
+Question: How can I know about placement drives?"
+59,FAQ060,Placements,original,"Category: Placements
+Question: Does the college guarantee job placement?"
+60,FAQ053,Placements,alternative,"Category: Placements
+Question: Is there a placement office at the college?"
+61,FAQ053,Placements,alternative,"Category: Placements
+Question: Does the college provide placement support?"
+62,FAQ053,Placements,alternative,"Category: Placements
+Question: Which department helps students with career opportunities?"
+63,FAQ054,Placements,alternative,"Category: Placements
+Question: What is the process for enrolling in campus placements?"
+64,FAQ054,Placements,alternative,"Category: Placements
+Question: Where should eligible students register for recruitment?"
+65,FAQ054,Placements,alternative,"Category: Placements
+Question: How do students sign up for placement opportunities?"
+66,FAQ055,Placements,alternative,"Category: Placements
+Question: Does the college offer technical skill training for jobs?"
+67,FAQ055,Placements,alternative,"Category: Placements
+Question: Can students attend technical preparation sessions?"
+68,FAQ055,Placements,alternative,"Category: Placements
+Question: What training is available to prepare students for recruitment?"
+69,FAQ056,Placements,alternative,"Category: Placements
+Question: Can students practice interviews before recruitment?"
+70,FAQ056,Placements,alternative,"Category: Placements
+Question: Does the college provide interview preparation sessions?"
+71,FAQ056,Placements,alternative,"Category: Placements
+Question: Are students given opportunities to practice job interviews?"
+72,FAQ057,Placements,alternative,"Category: Placements
+Question: Can students in their final year apply for campus recruitment?"
+73,FAQ057,Placements,alternative,"Category: Placements
+Question: Are final-year students eligible for placement opportunities?"
+74,FAQ057,Placements,alternative,"Category: Placements
+Question: What are the placement eligibility requirements for final-year students?"
+75,FAQ058,Placements,alternative,"Category: Placements
+Question: Does the placement cell help students find internships?"
+76,FAQ058,Placements,alternative,"Category: Placements
+Question: Where can eligible students get internship opportunities?"
+77,FAQ058,Placements,alternative,"Category: Placements
+Question: Can students receive support for internship opportunities?"
+78,FAQ059,Placements,alternative,"Category: Placements
+Question: How can I find out when companies visit for recruitment?"
+79,FAQ059,Placements,alternative,"Category: Placements
+Question: Where can I check campus recruitment announcements?"
+80,FAQ059,Placements,alternative,"Category: Placements
+Question: How do I get updates about upcoming placement drives?"
+81,FAQ060,Placements,alternative,"Category: Placements
+Question: Will every student receive a job through campus placements?"
+82,FAQ060,Placements,alternative,"Category: Placements
+Question: Can the college guarantee employment after graduation?"
+83,FAQ060,Placements,alternative,"Category: Placements
+Question: Is getting a job through campus recruitment guaranteed?"

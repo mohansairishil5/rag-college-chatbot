@@ -1,0 +1,41 @@
+question,expected_id,category,query_type,top_score,correct_rank,expected_score,correct_at_rank_1,correct_in_top_5
+What is the admission process?,FAQ001,Admissions,exact,0.7849006056785583,1.0,0.7849006056785583,True,True
+What documents do I need when applying to college?,FAQ002,Admissions,paraphrased,0.717068076133728,1.0,0.717068076133728,True,True
+Can I submit my college application through the internet?,FAQ003,Admissions,paraphrased,0.757474422454834,1.0,0.757474422454834,True,True
+Is there an eligibility requirement?,FAQ004,Admissions,exact,0.728537917137146,1.0,0.728537917137146,True,True
+I have not received my final results yet. Can I still apply?,FAQ005,Admissions,indirect,0.5145738124847412,1.0,0.5145738124847412,True,True
+What courses are available?,FAQ009,Courses,exact,0.7498902082443237,1.0,0.7498902082443237,True,True
+How long does an undergraduate degree take?,FAQ010,Courses,paraphrased,0.5573312044143677,1.0,0.5573312044143677,True,True
+Does the college offer computer science programs?,FAQ011,Courses,paraphrased,0.713810920715332,1.0,0.713810920715332,True,True
+Are practical classes conducted?,FAQ012,Courses,exact,0.8041278719902039,1.0,0.8041278719902039,True,True
+Where can I look at the subjects and topics in my course?,FAQ016,Courses,indirect,0.5668758153915405,1.0,0.5668758153915405,True,True
+How can I pay my tuition fees?,FAQ017,Fees,exact,0.7155386805534363,1.0,0.7155386805534363,True,True
+Is it possible to pay my college fees online?,FAQ018,Fees,paraphrased,0.8386308550834656,1.0,0.8386308550834656,True,True
+Can I split my tuition payment into smaller payments?,FAQ020,Fees,paraphrased,0.5790897607803345,1.0,0.5790897607803345,True,True
+Where can I get a fee receipt?,FAQ021,Fees,exact,0.7200969457626343,1.0,0.7200969457626343,True,True
+My fee transaction failed. What should I do?,FAQ022,Fees,indirect,0.651405930519104,1.0,0.651405930519104,True,True
+Does the college have a placement cell?,FAQ053,Placements,exact,0.8543534278869629,1.0,0.8543534278869629,True,True
+How do I sign up for campus placements?,FAQ054,Placements,paraphrased,0.6602826118469238,1.0,0.6602826118469238,True,True
+Will the college provide technical training for placements?,FAQ055,Placements,paraphrased,0.634772539138794,1.0,0.634772539138794,True,True
+Are mock interviews conducted?,FAQ056,Placements,exact,0.7580976486206055,1.0,0.7580976486206055,True,True
+How can I find out when companies are visiting for recruitment?,FAQ059,Placements,indirect,0.3943372368812561,,,False,False
+Does the college provide scholarships?,FAQ025,Scholarships,exact,0.7817511558532715,1.0,0.7817511558532715,True,True
+What conditions must I meet to receive a scholarship?,FAQ026,Scholarships,paraphrased,0.6352856159210205,2.0,0.596916675567627,False,True
+What is the procedure for applying for financial scholarships?,FAQ027,Scholarships,paraphrased,0.7500137686729431,1.0,0.7500137686729431,True,True
+Are merit-based scholarships available?,FAQ028,Scholarships,exact,0.8990217447280884,1.0,0.8990217447280884,True,True
+I want to know whether my scholarship application has been approved.,FAQ031,Scholarships,indirect,0.7458741068840027,1.0,0.7458741068840027,True,True
+How can I find the examination timetable?,FAQ032,Examinations,exact,0.8400323390960693,1.0,0.8400323390960693,True,True
+Where can I check my exam marks?,FAQ033,Examinations,paraphrased,0.6544368863105774,1.0,0.6544368863105774,True,True
+What happens if I am unable to attend an examination?,FAQ034,Examinations,paraphrased,0.662126898765564,1.0,0.662126898765564,True,True
+Are internal assessments conducted?,FAQ035,Examinations,exact,0.822280764579773,1.0,0.822280764579773,True,True
+I am unhappy with my marks. Can I request another evaluation?,FAQ036,Examinations,indirect,0.4209006130695343,4.0,0.32477059960365295,False,True
+Is attendance mandatory?,FAQ039,Attendance,exact,0.7841155529022217,1.0,0.7841155529022217,True,True
+Where can I see my attendance percentage?,FAQ040,Attendance,paraphrased,0.6673146486282349,1.0,0.6673146486282349,True,True
+Can I inform the college if I am absent?,FAQ041,Attendance,paraphrased,0.6014399528503418,1.0,0.6014399528503418,True,True
+Does attendance affect examination eligibility?,FAQ044,Attendance,exact,0.8755223751068115,1.0,0.8755223751068115,True,True
+My attendance percentage is incorrect. How can I get it fixed?,FAQ045,Attendance,indirect,0.5332232117652893,1.0,0.5332232117652893,True,True
+Does the college provide hostel facilities?,FAQ046,Hostel,exact,0.7706171274185181,1.0,0.7706171274185181,True,True
+What is the process for getting a room in the college hostel?,FAQ047,Hostel,paraphrased,0.6080853939056396,3.0,0.5946304798126221,False,True
+Are there different hostel facilities for students?,FAQ048,Hostel,paraphrased,0.7649992108345032,1.0,0.7649992108345032,True,True
+Are meals provided in the hostel?,FAQ049,Hostel,exact,0.8680242896080017,1.0,0.8680242896080017,True,True
+I am facing a problem in my hostel. Who can help me?,FAQ050,Hostel,indirect,0.6692619919776917,1.0,0.6692619919776917,True,True

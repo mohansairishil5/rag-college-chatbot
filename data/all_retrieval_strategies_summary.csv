@@ -1,0 +1,4 @@
+strategy,Hit_at_1,Hit_at_3,Hit_at_5,MRR_at_5
+Original_Category_Question_Answer,90.0,95.0,97.5,92.71
+Query_Expanded,90.0,100.0,100.0,94.17
+Question_Only,87.5,97.5,97.5,91.67

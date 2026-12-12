@@ -1,0 +1,13 @@
+question,expected_status,top_score,top_faq_id,top_faq_question
+What is the weather in Hyderabad today?,unanswerable,0.09487012028694153,FAQ051,Are visitors allowed in the hostel?
+Who won the FIFA World Cup?,unanswerable,0.09290880709886551,FAQ033,Where can I get my examination results?
+Explain how photosynthesis works.,unanswerable,0.20540641248226166,FAQ017,How can I pay my tuition fees?
+What is the exact hostel fee for international students?,unanswerable,0.527492880821228,FAQ046,Does the college provide hostel facilities?
+Can you recommend a laptop for machine learning?,unanswerable,0.3246011734008789,FAQ011,Are computer science courses available?
+What is the current stock price of Apple?,unanswerable,0.09720979630947113,FAQ059,How can I know about placement drives?
+Who is the Prime Minister of India?,unanswerable,0.10364051163196564,FAQ050,Whom should I contact for hostel complaints?
+Can I get a refund for my college fees?,answerable,0.7885164022445679,FAQ024,Can I request a fee refund?
+Does the college have a swimming pool?,unanswerable,0.4003474712371826,FAQ053,Does the college have a placement cell?
+What is the salary package offered by Google?,unanswerable,0.21980464458465576,FAQ026,Who is eligible for scholarships?
+What are the college admission requirements?,answerable,0.6677590608596802,FAQ004,Is there an eligibility requirement?
+How do I apply for hostel accommodation?,answerable,0.8424679636955261,FAQ047,How can I apply for hostel accommodation?

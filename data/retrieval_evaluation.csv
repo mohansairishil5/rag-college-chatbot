@@ -1,0 +1,42 @@
+
+question,expected_id,category,query_type
+"What is the admission process?",FAQ001,Admissions,exact
+"What documents do I need when applying to college?",FAQ002,Admissions,paraphrased
+"Can I submit my college application through the internet?",FAQ003,Admissions,paraphrased
+"Is there an eligibility requirement?",FAQ004,Admissions,exact
+"I have not received my final results yet. Can I still apply?",FAQ005,Admissions,indirect
+"What courses are available?",FAQ009,Courses,exact
+"How long does an undergraduate degree take?",FAQ010,Courses,paraphrased
+"Does the college offer computer science programs?",FAQ011,Courses,paraphrased
+"Are practical classes conducted?",FAQ012,Courses,exact
+"Where can I look at the subjects and topics in my course?",FAQ016,Courses,indirect
+"How can I pay my tuition fees?",FAQ017,Fees,exact
+"Is it possible to pay my college fees online?",FAQ018,Fees,paraphrased
+"Can I split my tuition payment into smaller payments?",FAQ020,Fees,paraphrased
+"Where can I get a fee receipt?",FAQ021,Fees,exact
+"My fee transaction failed. What should I do?",FAQ022,Fees,indirect
+"Does the college have a placement cell?",FAQ053,Placements,exact
+"How do I sign up for campus placements?",FAQ054,Placements,paraphrased
+"Will the college provide technical training for placements?",FAQ055,Placements,paraphrased
+"Are mock interviews conducted?",FAQ056,Placements,exact
+"How can I find out when companies are visiting for recruitment?",FAQ059,Placements,indirect
+"Does the college provide scholarships?",FAQ025,Scholarships,exact
+"What conditions must I meet to receive a scholarship?",FAQ026,Scholarships,paraphrased
+"What is the procedure for applying for financial scholarships?",FAQ027,Scholarships,paraphrased
+"Are merit-based scholarships available?",FAQ028,Scholarships,exact
+"I want to know whether my scholarship application has been approved.",FAQ031,Scholarships,indirect
+"How can I find the examination timetable?",FAQ032,Examinations,exact
+"Where can I check my exam marks?",FAQ033,Examinations,paraphrased
+"What happens if I am unable to attend an examination?",FAQ034,Examinations,paraphrased
+"Are internal assessments conducted?",FAQ035,Examinations,exact
+"I am unhappy with my marks. Can I request another evaluation?",FAQ036,Examinations,indirect
+"Is attendance mandatory?",FAQ039,Attendance,exact
+"Where can I see my attendance percentage?",FAQ040,Attendance,paraphrased
+"Can I inform the college if I am absent?",FAQ041,Attendance,paraphrased
+"Does attendance affect examination eligibility?",FAQ044,Attendance,exact
+"My attendance percentage is incorrect. How can I get it fixed?",FAQ045,Attendance,indirect
+"Does the college provide hostel facilities?",FAQ046,Hostel,exact
+"What is the process for getting a room in the college hostel?",FAQ047,Hostel,paraphrased
+"Are there different hostel facilities for students?",FAQ048,Hostel,paraphrased
+"Are meals provided in the hostel?",FAQ049,Hostel,exact
+"I am facing a problem in my hostel. Who can help me?",FAQ050,Hostel,indirect
